@@ -30,7 +30,9 @@ function ConcluirTarefa(props) {
     localStorage['tarefas'] = JSON.stringify(tarefas);
     setExibirModal(false);
     props.recarregarTarefas(true);
-  }
+    console.log(props.recarregarTarefas);
+
+  };
 
   return (
     <span className={props.className}>
@@ -61,12 +63,12 @@ function ConcluirTarefa(props) {
       </Modal>
     </span>
   );
-}
+};
 
 ConcluirTarefa.propTypes = {
   tarefa: PropTypes.object.isRequired,
   recarregarTarefas: PropTypes.func.isRequired,
   className: PropTypes.string
-}
+};
 
 export default ConcluirTarefa;

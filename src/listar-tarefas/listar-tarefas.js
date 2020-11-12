@@ -21,7 +21,7 @@ function ListarTarefas() {
       obterTarefas();
       setCarregarTarefas(false);
     };
-  });
+  }, [carregarTarefas]);
 
   return (
     <div className="text-center">
@@ -43,7 +43,7 @@ function ListarTarefas() {
         <tbody>
           <ItensListaTarefas
             tarefas={tarefas}
-            recarregar={setCarregarTarefas} />
+            recarregarTarefas={setCarregarTarefas} />
         </tbody>
       </Table>
     </div>
