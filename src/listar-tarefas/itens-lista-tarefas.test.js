@@ -43,6 +43,6 @@ describe('Teste do componente que exibe um item da listagem de tarefas', () => {
                 </tbody>
             </table>
         );
-        expect(getByTestId('nome-tarefa')).toHaveStyle('text-decoration: line-throught');
+        expect(getByTestId('nome-tarefa')).toHaveStyle('text-decoration: line-through');
     });
 });
