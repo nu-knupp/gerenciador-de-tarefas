@@ -42,7 +42,7 @@ function ItensListaTarefas(props) {
 
 ItensListaTarefas.propTypes = {
     tarefas: PropTypes.array.isRequired,
-    recarregrTarefas: PropTypes.func.isRequired
+    recarregarTarefas: PropTypes.func.isRequired
 };
 
 export default ItensListaTarefas;

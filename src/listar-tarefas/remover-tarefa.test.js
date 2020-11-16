@@ -15,7 +15,7 @@ describe('Teste do componente de remoção de tarefas', () => {
         ReactDOM.render(
             <RemoverTarefa
                 tarefa={tarefa}
-                recarregrTarefas={() => false} />, div);
+                recarregarTarefas={() => false} />, div);
         ReactDOM.unmountComponentAtNode(div);
     });
 
@@ -23,7 +23,7 @@ describe('Teste do componente de remoção de tarefas', () => {
         const { getByTestId } = render(
             <RemoverTarefa
                 tarefa={tarefa}
-                recarregrTarefas={() => false} />
+                recarregarTarefas={() => false} />
         );
         fireEvent.click(getByTestId('btn-abrir-modal'));
         expect(getByTestId('modal')).toHaveTextContent(nomeTarefa);

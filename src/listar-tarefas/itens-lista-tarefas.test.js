@@ -2,7 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 import ItensListarTarefas from './itens-lista-tarefas';
 import Tarefa from '../models/tarefa.model';
-import { render, fireEvent } from '@testing-library/react';
+import { render } from '@testing-library/react';
 import '@testing-library/jest-dom/extend-expect';
 
 describe('Teste do componente que exibe um item da listagem de tarefas', () => {
@@ -16,7 +16,7 @@ describe('Teste do componente que exibe um item da listagem de tarefas', () => {
         ReactDOM.render(
             <ItensListarTarefas
                 tarefas={[]}
-                recarregrTarefas={() => false} />, div);
+                recarregarTarefas={() => false} />, div);
         ReactDOM.unmountComponentAtNode(div);
     });
 
@@ -26,7 +26,7 @@ describe('Teste do componente que exibe um item da listagem de tarefas', () => {
                 <tbody>
                     <ItensListarTarefas
                         tarefas={[tarefa]}
-                        recarregrTarefas={() => false} />
+                        recarregarTarefas={() => false} />
                 </tbody>
             </table>
         );
@@ -39,7 +39,7 @@ describe('Teste do componente que exibe um item da listagem de tarefas', () => {
                 <tbody>
                     <ItensListarTarefas
                         tarefas={[tarefaConcluida]}
-                        recarregrTarefas={() => false} />
+                        recarregarTarefas={() => false} />
                 </tbody>
             </table>
         );

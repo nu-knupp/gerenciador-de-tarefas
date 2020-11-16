@@ -35,7 +35,8 @@ function RemoverTarefa(props) {
                 data-testid="btn-abrir-modal">
                 <FontAwesomeIcon icon={faTrashAlt} />
             </Button>
-            <Modal show={exibirModal} onHide={handleFecharModal}
+            <Modal show={exibirModal}
+                onHide={handleFecharModal}
                 data-testid="modal">
                 <Modal.Header>
                     <Modal.Title>Remover tarefa</Modal.Title>
@@ -62,8 +63,8 @@ function RemoverTarefa(props) {
 };
 
 RemoverTarefa.propTypes = {
-    tarefas: PropTypes.array.isRequired,
-    recarregrTarefas: PropTypes.func.isRequired
+    tarefa: PropTypes.object.isRequired,
+    recarregarTarefas: PropTypes.func.isRequired
 };
 
 export default RemoverTarefa;

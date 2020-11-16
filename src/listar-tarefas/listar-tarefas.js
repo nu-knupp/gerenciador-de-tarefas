@@ -5,7 +5,6 @@ import { A } from 'hookrouter';
 import { faPlus } from '@fortawesome/free-solid-svg-icons';
 import ItensListaTarefas from './itens-lista-tarefas';
 import Paginacao from './paginacao';
-import { event } from 'jquery';
 import Ordenacao from './ordenacao';
 
 
