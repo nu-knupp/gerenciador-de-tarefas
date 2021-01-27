@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import PropTypes, { func } from 'prop-types';
+import PropTypes from 'prop-types';
 import { Button, Form, Jumbotron, Modal } from 'react-bootstrap';
 import { navigate, A } from 'hookrouter';
 
@@ -20,7 +20,7 @@ function AtualizarTarefa(props) {
             setTarefa(tarefa.nome);
             setCarregarTarefa(false)
         };
-    }, [carregarTarefa], [props]);
+    }, [carregarTarefa, props]);
 
     function voltar(event) {
         event.preventDefault();
